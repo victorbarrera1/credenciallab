@@ -1,0 +1,169 @@
+{
+  "benchmark_label": "CredencialLab official corpus reference set",
+  "source_repo": "https://github.com/c2pa-org/public-testfiles",
+  "source_commit": "22beccc075707475b038d8789d0136c009e43143",
+  "license": "CC-BY-SA-4.0",
+  "redistribution": "metadata-only; fixture bytes are not bundled",
+  "fixtures": [
+    {
+      "label": "official-c2pa-1.4",
+      "path": "legacy/1.4/image/jpeg/adobe-20220124-A.jpg",
+      "bytes": 61720,
+      "git_blob_sha1": "be277a89ae0a3d12334e6bec6cc9722691a37ba5",
+      "sha256": "f999fd78bfe8a83c96e468a078830ba94485bc1bc6fd086fb94a43bd29dd0f23",
+      "url": "https://raw.githubusercontent.com/c2pa-org/public-testfiles/22beccc075707475b038d8789d0136c009e43143/legacy/1.4/image/jpeg/adobe-20220124-A.jpg"
+    },
+    {
+      "label": "official-c2pa-1.4",
+      "path": "legacy/1.4/image/jpeg/adobe-20220124-C.jpg",
+      "bytes": 140297,
+      "git_blob_sha1": "4b8df5e273c9694f4f9287e2064b66c2d3d33574",
+      "sha256": "75a8da33f6eaf1e16bf3b42cd78913b22b2e6a671fda217a508b1ba4230ce864",
+      "url": "https://raw.githubusercontent.com/c2pa-org/public-testfiles/22beccc075707475b038d8789d0136c009e43143/legacy/1.4/image/jpeg/adobe-20220124-C.jpg"
+    },
+    {
+      "label": "official-c2pa-1.4",
+      "path": "legacy/1.4/image/jpeg/adobe-20220124-CA.jpg",
+      "bytes": 178709,
+      "git_blob_sha1": "c0fc9ac13155427f8111e7b1d24bdbcebf59a8a3",
+      "sha256": "cafc48c53e651f7ba4622d1f72783827074211e42b9634cc863ec3be3c7651b3",
+      "url": "https://raw.githubusercontent.com/c2pa-org/public-testfiles/22beccc075707475b038d8789d0136c009e43143/legacy/1.4/image/jpeg/adobe-20220124-CA.jpg"
+    },
+    {
+      "label": "official-c2pa-1.4",
+      "path": "legacy/1.4/image/jpeg/adobe-20220124-CACA.jpg",
+      "bytes": 301473,
+      "git_blob_sha1": "4a6925893ca2cb7eb7fe6e697e7073cdae99039d",
+      "sha256": "cd2f56e195567b8bc4ec2a32bceb6577dcc3a0cf73e5e185c9289e2cc9c70629",
+      "url": "https://raw.githubusercontent.com/c2pa-org/public-testfiles/22beccc075707475b038d8789d0136c009e43143/legacy/1.4/image/jpeg/adobe-20220124-CACA.jpg"
+    },
+    {
+      "label": "official-c2pa-1.4",
+      "path": "legacy/1.4/image/jpeg/adobe-20220124-CACAICAICICA.jpg",
+      "bytes": 679260,
+      "git_blob_sha1": "9fc96de777136b5d652a5faa2b4fc1c5cdf3f4c8",
+      "sha256": "8bbb5d411cac117ab5f11e8784546356bc539f02696ba68f10b12b13c72c6c7a",
+      "url": "https://raw.githubusercontent.com/c2pa-org/public-testfiles/22beccc075707475b038d8789d0136c009e43143/legacy/1.4/image/jpeg/adobe-20220124-CACAICAICICA.jpg"
+    },
+    {
+      "label": "official-c2pa-1.4",
+      "path": "legacy/1.4/image/jpeg/adobe-20220124-CAI.jpg",
+      "bytes": 436261,
+      "git_blob_sha1": "7258f7f7d6e06765eaf29d17f661e962ad343c3f",
+      "sha256": "37ac97882b8d9371d8a5a781ff9434804b8c19addda0048251a6f64ea0a0c40f",
+      "url": "https://raw.githubusercontent.com/c2pa-org/public-testfiles/22beccc075707475b038d8789d0136c009e43143/legacy/1.4/image/jpeg/adobe-20220124-CAI.jpg"
+    },
+    {
+      "label": "official-c2pa-1.4",
+      "path": "legacy/1.4/image/jpeg/adobe-20220124-CAIAIIICAICIICAIICICA.jpg",
+      "bytes": 1629926,
+      "git_blob_sha1": "51983025fab1b97cc599f95a6f2ba864e8012cd6",
+      "sha256": "c8bf0278bd0f92e2dfe2576a22b23b9189f3688f08c1d518b80436ae631d7d68",
+      "url": "https://raw.githubusercontent.com/c2pa-org/public-testfiles/22beccc075707475b038d8789d0136c009e43143/legacy/1.4/image/jpeg/adobe-20220124-CAIAIIICAICIICAIICICA.jpg"
+    },
+    {
+      "label": "official-c2pa-1.4",
+      "path": "legacy/1.4/image/jpeg/adobe-20220124-CAICA.jpg",
+      "bytes": 378962,
+      "git_blob_sha1": "d665b56a334c8a30fc455459b263ba037f4f7625",
+      "sha256": "72d33f830c9025127df8006460b394daadef11fe37c70bc989433b6a65094904",
+      "url": "https://raw.githubusercontent.com/c2pa-org/public-testfiles/22beccc075707475b038d8789d0136c009e43143/legacy/1.4/image/jpeg/adobe-20220124-CAICA.jpg"
+    },
+    {
+      "label": "official-c2pa-1.4",
+      "path": "legacy/1.4/image/jpeg/adobe-20220124-CAICAI.jpg",
+      "bytes": 656258,
+      "git_blob_sha1": "d8b7df534b1c0c5b6b2b183934c1cd1b08dc1544",
+      "sha256": "47c3921850e6a2a0cc63d3aa27daf1ca5ae8e46ac496df0fbec6b2d8e4da3b68",
+      "url": "https://raw.githubusercontent.com/c2pa-org/public-testfiles/22beccc075707475b038d8789d0136c009e43143/legacy/1.4/image/jpeg/adobe-20220124-CAICAI.jpg"
+    },
+    {
+      "label": "official-c2pa-1.4",
+      "path": "legacy/1.4/image/jpeg/adobe-20220124-CI.jpg",
+      "bytes": 502356,
+      "git_blob_sha1": "83d9340721bba06beb2d210a33d707574abb3ca7",
+      "sha256": "45c5d9fd0e590216fcff8c86ef15f44ee7b88187b9f9f69b38ebe3dc8def2e3f",
+      "url": "https://raw.githubusercontent.com/c2pa-org/public-testfiles/22beccc075707475b038d8789d0136c009e43143/legacy/1.4/image/jpeg/adobe-20220124-CI.jpg"
+    },
+    {
+      "label": "official-c2pa-1.4",
+      "path": "legacy/1.4/image/jpeg/adobe-20220124-CICA.jpg",
+      "bytes": 373130,
+      "git_blob_sha1": "afe9e3071ccb1eed3d4a99e17eac6116f53f685b",
+      "sha256": "852517ac8a9357d092a3920796efd38b295d76c7cc5a48affc7a709786266f64",
+      "url": "https://raw.githubusercontent.com/c2pa-org/public-testfiles/22beccc075707475b038d8789d0136c009e43143/legacy/1.4/image/jpeg/adobe-20220124-CICA.jpg"
+    },
+    {
+      "label": "official-c2pa-1.4",
+      "path": "legacy/1.4/image/jpeg/adobe-20220124-CICACACA.jpg",
+      "bytes": 423926,
+      "git_blob_sha1": "22db85ed12e7af147587a0a7023c575047ef097e",
+      "sha256": "6d36ae2dfe2e9ae96ad1773e3385d42009a283da96fca0e7cb1cd88bd747df08",
+      "url": "https://raw.githubusercontent.com/c2pa-org/public-testfiles/22beccc075707475b038d8789d0136c009e43143/legacy/1.4/image/jpeg/adobe-20220124-CICACACA.jpg"
+    },
+    {
+      "label": "official-c2pa-1.4",
+      "path": "legacy/1.4/image/jpeg/adobe-20220124-CIE-sig-CA.jpg",
+      "bytes": 373421,
+      "git_blob_sha1": "957c373dddf76f12e7efc99e66f4a4a9c51c6c06",
+      "sha256": "9179857be72dd627ab192ee88776885ce07a31353a627f3d09ccf296bfe068ba",
+      "url": "https://raw.githubusercontent.com/c2pa-org/public-testfiles/22beccc075707475b038d8789d0136c009e43143/legacy/1.4/image/jpeg/adobe-20220124-CIE-sig-CA.jpg"
+    },
+    {
+      "label": "official-c2pa-1.4",
+      "path": "legacy/1.4/image/jpeg/adobe-20220124-CII.jpg",
+      "bytes": 686293,
+      "git_blob_sha1": "90862b1435af75023bc6034a0db76eb9f76d5492",
+      "sha256": "91cc638e01a01639aa6786184656589fac5aaadda39f8b35fc5d166c28e30403",
+      "url": "https://raw.githubusercontent.com/c2pa-org/public-testfiles/22beccc075707475b038d8789d0136c009e43143/legacy/1.4/image/jpeg/adobe-20220124-CII.jpg"
+    },
+    {
+      "label": "official-c2pa-1.4",
+      "path": "legacy/1.4/image/jpeg/adobe-20220124-E-clm-CAICAI.jpg",
+      "bytes": 656258,
+      "git_blob_sha1": "57e88677f57f9b13bc64a4d4627b6a7902c80498",
+      "sha256": "b3ff3f00c66602280977d3e4d962a836d33ab83953d0009f7c1e6490d0065feb",
+      "url": "https://raw.githubusercontent.com/c2pa-org/public-testfiles/22beccc075707475b038d8789d0136c009e43143/legacy/1.4/image/jpeg/adobe-20220124-E-clm-CAICAI.jpg"
+    },
+    {
+      "label": "official-c2pa-1.4",
+      "path": "legacy/1.4/image/jpeg/adobe-20220124-E-dat-CA.jpg",
+      "bytes": 178709,
+      "git_blob_sha1": "6284416b5a226538817f10996245b78f6eaa2b5c",
+      "sha256": "dae9d121060cec4b6f27ee8acda85ad461cf75f2261d90b463319b787342d7f9",
+      "url": "https://raw.githubusercontent.com/c2pa-org/public-testfiles/22beccc075707475b038d8789d0136c009e43143/legacy/1.4/image/jpeg/adobe-20220124-E-dat-CA.jpg"
+    },
+    {
+      "label": "official-c2pa-1.4",
+      "path": "legacy/1.4/image/jpeg/adobe-20220124-E-sig-CA.jpg",
+      "bytes": 178709,
+      "git_blob_sha1": "142f6dc7ba854af189b84ee58859de732aa3efef",
+      "sha256": "0d4c2774f1b7e94b9613bb952b0a76b6a178d22ac6d206d257d2af1376cbbff2",
+      "url": "https://raw.githubusercontent.com/c2pa-org/public-testfiles/22beccc075707475b038d8789d0136c009e43143/legacy/1.4/image/jpeg/adobe-20220124-E-sig-CA.jpg"
+    },
+    {
+      "label": "official-c2pa-1.4",
+      "path": "legacy/1.4/image/jpeg/adobe-20220124-E-uri-CA.jpg",
+      "bytes": 178709,
+      "git_blob_sha1": "8f57168cc9e41b348f01fb24425ab9c9e6c1da42",
+      "sha256": "56014faf6b97532252c9bb90dcf484923a8aa7bba197e84a8555044a35e4f3a6",
+      "url": "https://raw.githubusercontent.com/c2pa-org/public-testfiles/22beccc075707475b038d8789d0136c009e43143/legacy/1.4/image/jpeg/adobe-20220124-E-uri-CA.jpg"
+    },
+    {
+      "label": "official-c2pa-1.4",
+      "path": "legacy/1.4/image/jpeg/adobe-20220124-E-uri-CIE-sig-CA.jpg",
+      "bytes": 373421,
+      "git_blob_sha1": "7c45dd4f2c32bc27fd555ab5854108ae155ce7a5",
+      "sha256": "ce3d1e504d97cc24c76491323db3269810e75576e0bafd6d10d1dac75bafb638",
+      "url": "https://raw.githubusercontent.com/c2pa-org/public-testfiles/22beccc075707475b038d8789d0136c009e43143/legacy/1.4/image/jpeg/adobe-20220124-E-uri-CIE-sig-CA.jpg"
+    },
+    {
+      "label": "official-c2pa-1.4",
+      "path": "legacy/1.4/image/jpeg/adobe-20220124-I.jpg",
+      "bytes": 167548,
+      "git_blob_sha1": "819e6360553eec1ab599c683279b9ae9dd7c7596",
+      "sha256": "9d33d48863ac4f94711e289bebc43e849d45be1819ee16c479bd9a8385f1ae08",
+      "url": "https://raw.githubusercontent.com/c2pa-org/public-testfiles/22beccc075707475b038d8789d0136c009e43143/legacy/1.4/image/jpeg/adobe-20220124-I.jpg"
+    }
+  ]
+}
